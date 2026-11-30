@@ -13,7 +13,7 @@
     "check": "npm run check:i18n && astro check && npm run build"
   },
   "dependencies": {
-    "@astrojs/starlight": "^0.43.1",
+    "@astrojs/starlight": "^0.43.2",
     "astro": "^7.4.13"
   },
   "devDependencies": {
