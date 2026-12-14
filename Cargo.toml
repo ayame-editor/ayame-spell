@@ -21,7 +21,7 @@ ayame-spell-core = { version = "0.5.0", path = "crates/ayame-spell-core" }
 anyhow = "1"
 # Exact pins below keep the declared MSRV. Later releases that raise their MSRV
 # are evaluated deliberately before an upgrade.
-clap = { version = "=4.6.9", features = ["derive", "wrap_help"] }
+clap = { version = "=4.6.10", features = ["derive", "wrap_help"] }
 clap_complete = "=4.6.12"
 crossbeam-channel = "0.5"
 criterion = "=0.8.2"
@@ -45,7 +45,7 @@ serde_json = "1"
 sha2 = "0.11"
 toml = "1.1"
 toml_edit = "0.25"
-typos-dict = "=0.14.5"
+typos-dict = "=0.14.6"
 unicase = "2"
 unicode-normalization = "0.1"
 ureq = "3"
