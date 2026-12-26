@@ -7,6 +7,12 @@ and the project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+## [0.5.1-alpha.1] - 2026-12-26
+
+### Security
+
+- Updated Rust, site and VS Code extension dependencies to clear known advisories, including `serde_json` and `vite`.
+
 ### Changed
 
 - `import cspell` and `import prh` now parse YAML with `yaml-rust2` instead of

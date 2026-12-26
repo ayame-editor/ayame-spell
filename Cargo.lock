@@ -139,7 +139,7 @@ dependencies = [
 
 [[package]]
 name = "ayame-spell"
-version = "0.5.0"
+version = "0.5.1-alpha.1"
 dependencies = [
  "anyhow",
  "assert_cmd",
@@ -169,7 +169,7 @@ dependencies = [
 
 [[package]]
 name = "ayame-spell-core"
-version = "0.5.0"
+version = "0.5.1-alpha.1"
 dependencies = [
  "anyhow",
  "criterion",
@@ -1979,7 +1979,7 @@ dependencies = [
 
 [[package]]
 name = "xtask"
-version = "0.5.0"
+version = "0.5.1-alpha.1"
 dependencies = [
  "anyhow",
  "ayame-spell-core",

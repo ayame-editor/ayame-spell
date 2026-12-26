@@ -29,6 +29,7 @@ jobs:
       - uses: softprops/action-gh-release@v3
         with:
           body_path: release-notes.md
+          prerelease: ${{ contains(github.ref_name, '-') }}
 
   build:
     if: github.event_name == 'push'
